@@ -1,4 +1,4 @@
-# Curso de Bases de datos con PostgreSQL
+# Comandos base (PostgreSQL)
 
 ## Pasos para levantar el proyecto
 
